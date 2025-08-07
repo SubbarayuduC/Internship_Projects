@@ -1,0 +1,20 @@
+[
+    {
+        "customer_name": "Rayudu",
+        "customer_id": "2476302c-0ec7-4fdf-9282-e739a8735ffe",
+        "account_id": "38ec6493-0837-4866-81d8-a28071aebad6",
+        "balance": 2290.0,
+        "transactions": [
+            {
+                "type": "DEPOSIT",
+                "amount": 2500.0,
+                "timestamp": "2025-08-07T10:34:32.587154"
+            },
+            {
+                "type": "WITHDRAW",
+                "amount": 210.0,
+                "timestamp": "2025-08-07T10:35:27.863339"
+            }
+        ]
+    }
+]
